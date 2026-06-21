@@ -1,0 +1,7 @@
+streamlit
+carbontracker
+pandas
+matplotlib
+seaborn
+requests
+geocoder
